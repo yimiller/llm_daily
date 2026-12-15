@@ -11,6 +11,7 @@
 | [2026-12-12](2026-12-12.md) | GPT-6.3 Astra 发布、Anthropic 上调风险评级、信通院"方升"测评、MiniMax M4 / Qwen4 开源、上海"体系效率"路线 |
 | [2026-12-13](2026-12-13.md) | OpenAI 12 篇数学预印本宣称证明 abc/黎曼假设、OpenAI 11 月营收目标未达成、Meta/英伟达 Vera Rubin 投产、Anthropic 训练暂停跟进、昇腾开源大会与 Kimi K3.1 Pro 适配 |
 | [2026-12-14](2026-12-14.md) | Codex 持续模式详解（24 小时/数学 78.5%）、Anthropic 49 万用户调查、OpenAI 黎曼证明遭数学界质疑、BIS 出口新规、Qwen-SVG 与 MiniMax M4 评测 |
+| [2026-12-15](2026-12-15.md) | OpenAI Skydive 与 Gemini Agent、OpenAI 三人离职与 AI 黑客潮、DeepSeek V4.1 Flash-1214、Apple 智能国行接入千问、字节 Seed 2.2/Seed3D 3.0 与可灵 4.5 Preview |
 
 ## 文件命名
 
