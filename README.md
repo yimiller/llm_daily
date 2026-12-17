@@ -13,6 +13,7 @@
 | [2026-12-14](2026-12-14.md) | Codex 持续模式详解（24 小时/数学 78.5%）、Anthropic 49 万用户调查、OpenAI 黎曼证明遭数学界质疑、BIS 出口新规、Qwen-SVG 与 MiniMax M4 评测 |
 | [2026-12-15](2026-12-15.md) | OpenAI Skydive 与 Gemini Agent、OpenAI 三人离职与 AI 黑客潮、DeepSeek V4.1 Flash-1214、Apple 智能国行接入千问、字节 Seed 2.2/Seed3D 3.0 与可灵 4.5 Preview |
 | [2026-12-16](2026-12-16.md) | Google Gemini Decision 2 与 Lyria 4、英伟达暂停对华 AI 芯片交付传闻、Anthropic 阻断 GTG-23003 招募网络、海光深算四号与曙光 scaleX192、PixVerse V7 与阿里 HappyOyster 1.5 |
+| [2026-12-17](2026-12-17.md) | Google Gemini Titanium 网络防御模型、谷歌 10 亿美元 FTC 和解、Anthropic 内部 4.3 万 agent 报告、字节 FORCE 大会 Seedance 2.6 与 Seed 2.2 Turbo、Physical Intelligence π1 与 206 亿美元估值 |
 
 ## 文件命名
 
