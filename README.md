@@ -14,6 +14,7 @@
 | [2026-12-15](2026-12-15.md) | OpenAI Skydive 与 Gemini Agent、OpenAI 三人离职与 AI 黑客潮、DeepSeek V4.1 Flash-1214、Apple 智能国行接入千问、字节 Seed 2.2/Seed3D 3.0 与可灵 4.5 Preview |
 | [2026-12-16](2026-12-16.md) | Google Gemini Decision 2 与 Lyria 4、英伟达暂停对华 AI 芯片交付传闻、Anthropic 阻断 GTG-23003 招募网络、海光深算四号与曙光 scaleX192、PixVerse V7 与阿里 HappyOyster 1.5 |
 | [2026-12-17](2026-12-17.md) | Google Gemini Titanium 网络防御模型、谷歌 10 亿美元 FTC 和解、Anthropic 内部 4.3 万 agent 报告、字节 FORCE 大会 Seedance 2.6 与 Seed 2.2 Turbo、Physical Intelligence π1 与 206 亿美元估值 |
+| [2026-12-18](2026-12-18.md) | OpenAI 自研芯片 Jalapeño 首测 17 倍每瓦吞吐、美国四州起诉 9 家 AI 公司、Gemini Live Duplex 1 全双工语音、Meta Muse Video 2 登顶 Arena、Mistral 5 开放权重与腾讯 HyImage3.5 |
 
 ## 文件命名
 
