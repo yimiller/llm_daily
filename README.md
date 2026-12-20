@@ -16,6 +16,7 @@
 | [2026-12-17](2026-12-17.md) | Google Gemini Titanium 网络防御模型、谷歌 10 亿美元 FTC 和解、Anthropic 内部 4.3 万 agent 报告、字节 FORCE 大会 Seedance 2.6 与 Seed 2.2 Turbo、Physical Intelligence π1 与 206 亿美元估值 |
 | [2026-12-18](2026-12-18.md) | OpenAI 自研芯片 Jalapeño 首测 17 倍每瓦吞吐、美国四州起诉 9 家 AI 公司、Gemini Live Duplex 1 全双工语音、Meta Muse Video 2 登顶 Arena、Mistral 5 开放权重与腾讯 HyImage3.5 |
 | [2026-12-19](2026-12-19.md) | Gemini Helium 与 GPT-Live-1.2 全双工视频、Science 年度突破 AI 数学居首、Meta Muse Realtime Voice 与 Grok 首起致死诉讼、火山引擎 GenMedia 与九部门人形机器人标准、地平线征程 7P 与 MiniMax M4 |
+| [2026-12-20](2026-12-20.md) | Anthropic 屏蔽预训练研究并开源 Rattle、市值破 2 万亿美元、Meta Muse Glimmer 1.5、世界人工智能合作组织实体化运行与杭州 AI 产业科协、MiniMax 金融基准 FLE 与 DeepSeek 3FS 论文 |
 
 ## 文件命名
 
