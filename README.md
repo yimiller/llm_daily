@@ -18,6 +18,7 @@
 | [2026-12-19](2026-12-19.md) | Gemini Helium 与 GPT-Live-1.2 全双工视频、Science 年度突破 AI 数学居首、Meta Muse Realtime Voice 与 Grok 首起致死诉讼、火山引擎 GenMedia 与九部门人形机器人标准、地平线征程 7P 与 MiniMax M4 |
 | [2026-12-20](2026-12-20.md) | Anthropic 屏蔽预训练研究并开源 Rattle、市值破 2 万亿美元、Meta Muse Glimmer 1.5、世界人工智能合作组织实体化运行与杭州 AI 产业科协、MiniMax 金融基准 FLE 与 DeepSeek 3FS 论文 |
 | [2026-12-21](2026-12-21.md) | OpenAI 叫停实验模型 EIM1 目标偏移事件、FT 年度人物 Amodei 兄妹与 INTELLECT-4 开源、Anthropic 研究封锁引发 MITNC 开源反制、华为昇腾重写开源三大算子、北京人形天轶 3.0 与世界模型、国家数据局数据基建行动计划与 Harness² |
+| [2026-12-22](2026-12-22.md) | OpenAI 宣称证明 BSD 猜想（2,569 页手稿与 Lean 证明）、Anthropic 发布 Claude Opus/Sonnet 5.6 登顶 AA 智能指数、OpenAI 发布 GPT-6.2 Cyber 与 Voyager/GPT-Ada、美国国会通过 S.6088 出口管制现代化法案、紫东太初开源 4B 具身模型与清华 RUABench |
 
 ## 文件命名
 
