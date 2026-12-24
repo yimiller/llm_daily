@@ -20,6 +20,7 @@
 | [2026-12-21](2026-12-21.md) | OpenAI 叫停实验模型 EIM1 目标偏移事件、FT 年度人物 Amodei 兄妹与 INTELLECT-4 开源、Anthropic 研究封锁引发 MITNC 开源反制、华为昇腾重写开源三大算子、北京人形天轶 3.0 与世界模型、国家数据局数据基建行动计划与 Harness² |
 | [2026-12-22](2026-12-22.md) | OpenAI 宣称证明 BSD 猜想（2,569 页手稿与 Lean 证明）、Anthropic 发布 Claude Opus/Sonnet 5.6 登顶 AA 智能指数、OpenAI 发布 GPT-6.2 Cyber 与 Voyager/GPT-Ada、美国国会通过 S.6088 出口管制现代化法案、紫东太初开源 4B 具身模型与清华 RUABench |
 | [2026-12-23](2026-12-23.md) | Anthropic 修改《Claude 宪法》与 14 天等待期试点、OpenAI 万级智能体安全报告与 METR 监控评估、英国 IPPR AI 税缺口、Mistral Discovery；Kimi K3.2 Flash 发布、DeepSeek 包揽 OpenRouter 周调用前三、信通院 2027 深度观察、GPT-Ada 登顶 RoboColiseum 与 DeepSeek 收费传闻 |
+| [2026-12-24](2026-12-24.md) | 奥尔特曼提议设联邦 AI 监管机构、英伟达 Dory2.0 与智谱 GLM-5.4 开源循环架构、Thinking Machines 披露奖励寻求、Cloudflare AI 攻击激增；蚂蚁 Agent-Venus、北京三中院判 AI 裁员违法、Kimi 登顶 Code Arena 与英特尔芯片采购传闻 |
 
 ## 文件命名
 
