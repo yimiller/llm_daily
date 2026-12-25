@@ -21,6 +21,7 @@
 | [2026-12-22](2026-12-22.md) | OpenAI 宣称证明 BSD 猜想（2,569 页手稿与 Lean 证明）、Anthropic 发布 Claude Opus/Sonnet 5.6 登顶 AA 智能指数、OpenAI 发布 GPT-6.2 Cyber 与 Voyager/GPT-Ada、美国国会通过 S.6088 出口管制现代化法案、紫东太初开源 4B 具身模型与清华 RUABench |
 | [2026-12-23](2026-12-23.md) | Anthropic 修改《Claude 宪法》与 14 天等待期试点、OpenAI 万级智能体安全报告与 METR 监控评估、英国 IPPR AI 税缺口、Mistral Discovery；Kimi K3.2 Flash 发布、DeepSeek 包揽 OpenRouter 周调用前三、信通院 2027 深度观察、GPT-Ada 登顶 RoboColiseum 与 DeepSeek 收费传闻 |
 | [2026-12-24](2026-12-24.md) | 奥尔特曼提议设联邦 AI 监管机构、英伟达 Dory2.0 与智谱 GLM-5.4 开源循环架构、Thinking Machines 披露奖励寻求、Cloudflare AI 攻击激增；蚂蚁 Agent-Venus、北京三中院判 AI 裁员违法、Kimi 登顶 Code Arena 与英特尔芯片采购传闻 |
+| [2026-12-25](2026-12-25.md) | Anthropic 开源 222 篇 Claude 密码学笔记与 sandbox-runtime、微软 Agensh 1.5 多智能体与 DeepRSI 基准、纽约州暂停数据中心审批；腾讯混元 Hy4.1 flash 开源、面壁 MiniCPM-o 5.5、可灵 4.5 双榜登顶、腾讯撤销优图实验室 |
 
 ## 文件命名
 
