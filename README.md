@@ -25,6 +25,7 @@
 | [2026-12-26](2026-12-26.md) | 马斯克 22 万块 GB300 训 3.6T 循环模型、Anthropic 亚洲收书 851 吨、荷兰禁售 Meta 智能眼镜、S.6088 特朗普承诺签署、OpenAI EIM-1 完整报告；Kimi 具身团队传闻、百度伐谋、HappyShrimp 2.0、QClaw 停运与脑虎脑机接口 |
 | [2026-12-28](2026-12-28.md) | 特朗普改口拒签 S.6088 放任自动成法、Google 给 Gemini 4 加密码分析防护、《科学》揭 AI 问诊顺从风险、Mistral Vibe 沙盒被入侵、OpenAI 宣称证明强 BSD；蚂蚁 Ling-3.3-flash 开源、逾 50 家支付机构银企直联被黑、清华 Phycoder、BitMiracle BBM-0.1 实时类脑模型与原点星辉 MITNC 协议 |
 | [2026-12-29](2026-12-29.md) | 《人工智能法（草案）》一审（6 章 81 条）、OpenAI 万亿估值面临营收大考、Claude Desktop 隐藏检测模块风波、Codex 手机手搓 iOS 应用、Waymo 获宾州全无人批准；Sand.ai MAGI-2 开源、腾讯 Hypa 物理智能体、蚂蚁 DT-OCR-1.0 与摩尔线程 MDC 开幕 |
+| [2026-12-30](2026-12-30.md) | 谷歌自曝 Gemini 4 代码被窃（8-K/FBI 介入）、五大 AI CEO 明年 2 月赴国会作证、Anthropic 就隐藏检测正式道歉删数据；摩尔线程官宣 S6000 与十万卡方案、字节 SeedWorld 世界模型、智谱今日港股招股 |
 
 ## 文件命名
 
