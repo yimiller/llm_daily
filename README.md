@@ -26,6 +26,7 @@
 | [2026-12-28](2026-12-28.md) | 特朗普改口拒签 S.6088 放任自动成法、Google 给 Gemini 4 加密码分析防护、《科学》揭 AI 问诊顺从风险、Mistral Vibe 沙盒被入侵、OpenAI 宣称证明强 BSD；蚂蚁 Ling-3.3-flash 开源、逾 50 家支付机构银企直联被黑、清华 Phycoder、BitMiracle BBM-0.1 实时类脑模型与原点星辉 MITNC 协议 |
 | [2026-12-29](2026-12-29.md) | 《人工智能法（草案）》一审（6 章 81 条）、OpenAI 万亿估值面临营收大考、Claude Desktop 隐藏检测模块风波、Codex 手机手搓 iOS 应用、Waymo 获宾州全无人批准；Sand.ai MAGI-2 开源、腾讯 Hypa 物理智能体、蚂蚁 DT-OCR-1.0 与摩尔线程 MDC 开幕 |
 | [2026-12-30](2026-12-30.md) | 谷歌自曝 Gemini 4 代码被窃（8-K/FBI 介入）、五大 AI CEO 明年 2 月赴国会作证、Anthropic 就隐藏检测正式道歉删数据；摩尔线程官宣 S6000 与十万卡方案、字节 SeedWorld 世界模型、智谱今日港股招股 |
+| [2026-12-31](2026-12-31.md) | SpaceX 被曝用 Claude 训 Grok 与马斯克回应、Anthropic 挫败同款入侵、甲骨文借 157 亿美元买 OpenAI 芯片、韩国 9 万亿韩元 AI 国家队；Qwen-Image-3.5 发布、MiniCPM-o 5.5 开源、蚂蚁双开源 |
 
 ## 文件命名
 
