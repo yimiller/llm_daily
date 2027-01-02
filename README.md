@@ -28,6 +28,7 @@
 | [2026-12-30](2026-12-30.md) | 谷歌自曝 Gemini 4 代码被窃（8-K/FBI 介入）、五大 AI CEO 明年 2 月赴国会作证、Anthropic 就隐藏检测正式道歉删数据；摩尔线程官宣 S6000 与十万卡方案、字节 SeedWorld 世界模型、智谱今日港股招股 |
 | [2026-12-31](2026-12-31.md) | SpaceX 被曝用 Claude 训 Grok 与马斯克回应、Anthropic 挫败同款入侵、甲骨文借 157 亿美元买 OpenAI 芯片、韩国 9 万亿韩元 AI 国家队；Qwen-Image-3.5 发布、MiniCPM-o 5.5 开源、蚂蚁双开源 |
 | [2027-01-01](2027-01-01.md) | Grok 5 发布 Beta（AA 独立实测 60 分）、River AI 4 人 60 天开源 2.66T 基座、英伟达官宣进军前沿模型（Nemotron 4 Super）、桌面端隐私二连击跟进；中国电信 Xing4.1-Flash 全国产训练开源、北大 LADS 无损防蒸馏 |
+| [2027-01-02](2027-01-02.md) | 特斯拉 Optimus Gen 3 亮相、Anthropic 官宣误发数据两年半并道歉、OpenAI 55 篇论文挑战宇宙审查假说、纽约 RAISE 法案生效；港中文 Native-RUA 开源、蚂蚁 Uni-Merge 免训练合并、腾讯 WeMM-Decision 静默上架 |
 
 ## 文件命名
 
